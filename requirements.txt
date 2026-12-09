@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+matplotlib
+soundfile
+librosa
+scikit-learn
+requests
+torch
+torchaudio
+webrtcvad-wheels
+silero-vad
+ipython
