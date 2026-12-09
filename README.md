@@ -106,9 +106,14 @@ Results are written to `results/`: `table3_overall.csv`, `table4_distractor.csv`
 ```
 .
 ├── VAD_VOiCES_Comparison_Abdulameer_Aljmmali.ipynb   # full pipeline: data, labels, five systems, evaluation
+├── VAD_VOiCES_Code_Abdulameer_Aljmmali.ipynb         # code notebook
+├── VAD_VOiCES_Paper_Abdulameer_Aljmmali.pdf          # research paper
+├── VAD_VOiCES_Presentation_Abdulameer_Aljmmali.pptx  # presentation slides
 ├── requirements.txt                                   # Python dependencies for running outside Colab
 └── README.md
 ```
+
+The full write-up is in the [paper](VAD_VOiCES_Paper_Abdulameer_Aljmmali.pdf) and the [presentation](VAD_VOiCES_Presentation_Abdulameer_Aljmmali.pptx).
 
 ## Requirements
 
@@ -122,4 +127,4 @@ This project uses the VOiCES corpus, released under the Creative Commons Attribu
 
 ## License
 
-Code in this repository: `<TODO: e.g. MIT>`.
+The code in this repository is released under the MIT License. Copyright (c) 2026 Abdulameer Farhan Aljmmali.
